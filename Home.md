@@ -4,3 +4,4 @@ A small 2D game engine.
 * C++
 * Visual Studio 2017
 ***
+[[Graphics|Graphics Class]]

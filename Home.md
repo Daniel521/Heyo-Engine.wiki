@@ -1,8 +1,6 @@
-# Heyo
-## How's life?
-### Life's alright.
-
+# Heyo::Engine
+A small 2D game engine.
+* Using SDL2 library
+* C++
+* Visual Studio 2017
 ***
-
-Normal text.
-Blah.

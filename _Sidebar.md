@@ -1,4 +1,4 @@
 * [Home](Home)
-* [Setup & Requirements](Setup_&_Requirements)
+* [Setup & Requirements](Setup & Requirements)
 * Code
-    * [Graphics](Graphics_Class)
+    * [Graphics](Graphics Class)
